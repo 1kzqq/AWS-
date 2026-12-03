@@ -31,5 +31,12 @@ Challenge lab
 Module 4 Knowledge Check
 <img width="1830" height="878" alt="{9E585C2A-A858-4EF9-98A7-2A8FAFFB275E}" src="https://github.com/user-attachments/assets/70acfff8-bf27-4d2c-ac4b-d01a2b93987a" />
 -
+Lab 5 - Guided Lab: Facial Recognition
+<img width="1838" height="934" alt="image" src="https://github.com/user-attachments/assets/13d43f7c-d851-421d-a2ee-1f1182d628a2" />
+-
 Module 5 Knowledge Check
 <img width="1824" height="877" alt="image" src="https://github.com/user-attachments/assets/baccc75e-2cc9-4e9c-b136-565d0f321872" />
+-
+Module 6 Knowledge Check
+<img width="1747" height="904" alt="image" src="https://github.com/user-attachments/assets/58e566cb-2c6d-4d35-8d6a-af5e3deb0c52" />
+-
