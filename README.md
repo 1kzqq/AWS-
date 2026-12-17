@@ -43,3 +43,6 @@ Module 6 Knowledge Check
 Lab 6 - Amazon Lex - Create a chatbot
 <img width="1772" height="895" alt="{02FBA137-CC59-426C-B306-0C769EE735B9}" src="https://github.com/user-attachments/assets/23b0a797-a092-48d2-b5b6-cb1dc17f8dfe" />
 -
+Module 7 Knowledge Check
+<img width="1897" height="863" alt="image" src="https://github.com/user-attachments/assets/cf7139a5-a699-456a-8c1e-0048ce761664" />
+-
